@@ -16,3 +16,13 @@
 @import url('./badges.css');
 @import url('./back-link.css');
 @import url('./footer.css');
+
+.gallery {
+  list-style: none;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  grid-template-columns: repeat(3, 360px);
+  column-gap: 24px;
+  row-gap: 20px;
+}
